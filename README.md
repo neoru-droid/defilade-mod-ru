@@ -1,0 +1,91 @@
+# Defilade - Mod Menu "HQ Console" v1.0 [EN / RU] + Free .CT Tables
+
+[Русский ↓](#user-content-ru)
+
+![Defilade HQ Console Mod Menu Cover](docs/screenshots/cover_wide_en.png)
+
+Bilingual (`EN / RU`) armored in-game mod menu **"HQ Console"** for **Defilade** (`Early Access v0.1.241`, Steam build `27420905`), plus free Day-0 standalone **Cheat Engine `.CT` tables (`EN` + `RU`)** for offline Single-Player / Skirmish AI.
+
+Press **`F1`** (or **`F2`**) in battle to open the chamfered military command console with protruding beveled steel tabs, live amber-phosphor CRT drop radar, 16-segment LED meters, and backlit aviation switches (clears all 4 HUD edges, draggable by header, `80% / 100% / 125%` Steam Deck scaling). Works standalone on the English version or alongside my [Russian localization for Defilade](https://github.com/neoru-droid/defilade-ru) in any install/uninstall order without external loaders.
+
+- **Game page, EN demo video & updates (EN):** https://neoru-droid.com/en/games/defilade/
+- **Страница игры, видео и обновления (RU):** https://neoru-droid.com/games/defilade/
+- **Early Access (14 days, then free on GitHub):** https://boosty.to/cd_tixo
+
+## What is inside HQ Console
+
+- **Battlefield Spawner & CRT Radar Drop (36 units):** amber-phosphor isometric drop radar with live sweep, faction selector (`Allies / Enemy / Rebels`), instant search filter, and one-click spawning for infantry squads, armor, helicopters, fortifications, and direct strikes.
+- **Combat & Economy Controls:** 16-segment Supply and Manpower LED meters, `+5,000 Supply`, `+200 Men`, `Zero Enemy`, backlit hardware toggles for Infantry God Mode (enemies keep fighting), Vehicle God & Instant Repair, Infinite Ammo & No Jams, Instant Reload, Free Airstrikes / Artillery / Nuke, Reveal Fog of War, No Suppression, Battle Tempo `0x..4x`, and one-click presets (`Defense Line / Full Assault / Sandbox / Alt+0 Reset`).
+- **Battlefield Camera:** free zoom and pitch overrides with presets (`Tactical / High Overview / Low Cinematic`) and clean restore.
+- **Safety:** 100% offline, automatic lock in multiplayer / PvP matches, clean `Alt+0` rollback, and Steam Deck / Linux support (`install-steamdeck.sh`).
+
+## Screenshots
+
+| Combat & Gauges (EN) | Info & Hotkeys (EN) |
+| --- | --- |
+| ![Combat EN](docs/screenshots/04_pult_combat_en.png) | ![Info EN](docs/screenshots/05_pult_info_en.png) |
+
+| Spawner & Radar Drop (RU) | Camera & Telemetry (RU) |
+| --- | --- |
+| ![Spawner RU](docs/screenshots/02_pult_spawn_radar_ru.png) | ![Camera RU](docs/screenshots/03_pult_camera_ru.png) |
+
+## Installation
+
+### Free Cheat Engine `.CT` Tables (Available Day 0 in Releases)
+
+1. Download `Defilade_CT_RU_EN_v1.0.zip` from [GitHub Releases](https://github.com/neoru-droid/defilade-mod-ru/releases/latest) (contains `Defilade_v1.0.CT` and `Defilade_RU_v1.0.CT`).
+2. Launch Defilade and start a Single-Player match (Skirmish / Defend vs AI).
+3. Open the `.CT` file in Cheat Engine 7.4+, attach to `Defilade.exe`, and enable options one by one (`Alt+0` resets everything).
+
+### HQ Console Mod Menu (Windows / Steam Deck)
+
+1. Extract `Defilade-ModMenu-v1.0.zip` to a separate folder.
+2. On Windows run `Defilade-ModMenu-Install.bat` and click Install. On Steam Deck / Linux run `bash install-steamdeck.sh --install`.
+3. Press `F1` (or `F2`) in battle. Use the installer's Uninstall button (or `bash install-steamdeck.sh --uninstall`) to restore vanilla files.
+
+---
+
+<a id="user-content-ru"></a>
+
+# Defilade - Мод-меню «Пульт штаба» v1.0 [EN / RU] и бесплатные таблицы .CT
+
+![Обложка мод-меню Defilade](docs/screenshots/cover_wide.png)
+
+Внутриигровое мод-меню **«Пульт штаба»** для **Defilade** (`Early Access v0.1.241`, сборка Steam `27420905`) с интерфейсом `RU / EN`, плюс бесплатные таблицы Cheat Engine (`.CT` RU + EN) в День 0.
+
+Открывается в бою по **`F1`** (или **`F2`**) в виде тактической бронеконсоли со скошенным корпусом, выступающими верхними металлическими вкладками, фосфорным ЭЛТ-радаром, 16-сегментными LED-шкалами и авиационными тумблерами (не перекрывает края HUD, перетаскивается за шапку, масштаб `80% / 100% / 125%`). Не требует сторонних загрузчиков и полностью совместимо с моим [русификатором Defilade v1.0](https://github.com/neoru-droid/defilade-ru) - пакеты ставятся и удаляются в любом порядке.
+
+- **Страница игры, демо-видео и обновления:** https://neoru-droid.com/games/defilade/
+- **Ранний доступ на Boosty (14 дней, затем бесплатно здесь):** https://boosty.to/cd_tixo
+- **Уведомления о фиксах под патчи Steam:** https://t.me/neoru_droid
+
+## Что внутри «Пульта штаба»
+
+- **Тактический спавнер и ЭЛТ-радар сброса (36 юнитов):** фосфорный ромбовидный радар с живой развёрткой для выбора точки высадки, выбор стороны (`Свои / Враги / Повстанцы`), быстрый поиск и вызов пехоты, бронетехники, вертолётов, укреплений и прямых ударов.
+- **Боевой пульт и экономика:** 16-сегментные LED-шкалы снабжения и бойцов, `+5 000 снабж.`, `+200 бойцов`, `Обнулить врага`, авиационные тумблеры (бессмертие пехоты и техники с ремонтом, бесконечный БК без клинов, мгновенная перезарядка, бесплатные авиаудары / арта / ЯО, снятие тумана войны, нет подавления), темп боя `0x..4x` и пресеты (`Оборона рубежа / Полный штурм / Песочница / Сброс Alt+0`).
+- **Свободная камера:** настройка зума и наклона с пресетами (`Тактический / Обзор карты / Низкий кино`) и чистый откат.
+- **Безопасность:** полный офлайн-режим, автоматическая блокировка функций в сетевых PvP-матчах, чистый откат по `Alt+0` и поддержка Steam Deck (`install-steamdeck.sh`).
+
+## Скриншоты из игры
+
+| Боевой пульт (RU) | Спавнер и радар (RU) |
+| --- | --- |
+| ![Боевой пульт RU](docs/screenshots/01_pult_combat_ru.png) | ![Спавнер RU](docs/screenshots/02_pult_spawn_radar_ru.png) |
+
+| Камера и телеметрия (RU) | Совместно с русификатором (RU) |
+| --- | --- |
+| ![Камера RU](docs/screenshots/03_pult_camera_ru.png) | ![Совместно с RU](docs/screenshots/06_pult_coexist_ru.png) |
+
+## Установка
+
+### Бесплатные таблицы Cheat Engine (.CT, доступны сразу)
+
+1. Скачай `Defilade_CT_RU_EN_v1.0.zip` из [GitHub Releases](https://github.com/neoru-droid/defilade-mod-ru/releases/latest) (внутри русская `Defilade_RU_v1.0.CT` и английская `Defilade_v1.0.CT`).
+2. Запусти Defilade и зайди в одиночный бой (Схватка или Оборона против ИИ).
+3. Открой таблицу в Cheat Engine 7.4+, подключи `Defilade.exe` и включай нужные строки по одной (`Alt+0` сбрасывает всё).
+
+### Мод-меню «Пульт штаба» (Windows / Steam Deck)
+
+1. Распакуй `Defilade-ModMenu-v1.0.zip` в отдельную папку.
+2. На Windows запусти `Defilade-ModMenu-Install.bat` и нажми «Установить». На Steam Deck / Linux выполни `bash install-steamdeck.sh --install`.
+3. В бою нажми `F1` (или `F2`). Для удаления нажми «Удалить» в установщике или выполни `bash install-steamdeck.sh --uninstall`.
