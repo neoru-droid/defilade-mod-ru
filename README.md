@@ -1,12 +1,12 @@
-# Defilade - Mod Menu "HQ Console" v1.0 [EN / RU] + Free .CT Tables
+# Defilade - Mod Menu "HQ Console" v1.0.2 [EN / RU] + Free .CT Tables
 
 [Русский ↓](#user-content-ru)
 
 ![Defilade HQ Console Mod Menu Cover](docs/screenshots/cover_wide_en.png)
 
-Bilingual (`EN / RU`) armored in-game mod menu **"HQ Console"** for **Defilade** (`Early Access v0.1.241`, Steam build `27420905`), plus free Day-0 standalone **Cheat Engine `.CT` tables (`EN` + `RU`)** for offline Single-Player / Skirmish AI.
+Bilingual (`EN / RU`) in-game mod menu **"HQ Console"** for **Defilade** (`Early Access v0.1.277`, Steam build `27690032`), plus free Day-0 standalone **Cheat Engine `.CT` tables (`EN` + `RU`, v1.0.2)** for offline Single-Player / Skirmish AI.
 
-Press **`F1`** (or **`F2`**) in battle to open the chamfered military command console with protruding beveled steel tabs, live amber-phosphor CRT drop radar, 16-segment LED meters, and backlit aviation switches (clears all 4 HUD edges, draggable by header, `80% / 100% / 125%` Steam Deck scaling). Works standalone on the English version or alongside my [Russian localization for Defilade](https://github.com/neoru-droid/defilade-ru) in any install/uninstall order without external loaders.
+Press **`F1`** (or **`F2`**) in battle to open the Defilade-styled tactical console with unit spawner, map drop selector, combat toggles, and camera presets (`80% / 100% / 125%` scaling). Works standalone on the English version or alongside my [Russian localization for Defilade v1.5](https://github.com/neoru-droid/defilade-ru) in any install/uninstall order without external loaders.
 
 - **Game page, EN demo video & updates (EN):** https://neoru-droid.com/en/games/defilade/
 - **Страница игры, видео и обновления (RU):** https://neoru-droid.com/games/defilade/
@@ -33,27 +33,28 @@ Press **`F1`** (or **`F2`**) in battle to open the chamfered military command co
 
 ### Free Cheat Engine `.CT` Tables (Available Day 0 in Releases)
 
-1. Download `Defilade_CT_RU_EN_v1.0.zip` from [GitHub Releases](https://github.com/neoru-droid/defilade-mod-ru/releases/latest) (contains `Defilade_v1.0.CT` and `Defilade_RU_v1.0.CT`).
-2. Launch Defilade and start a Single-Player match (Skirmish / Defend vs AI).
-3. Open the `.CT` file in Cheat Engine 7.4+, attach to `Defilade.exe`, and enable options one by one (`Alt+0` resets everything).
+1. Download `Defilade_CT_RU_EN_v1.0.2.zip` from [GitHub Releases](https://github.com/neoru-droid/defilade-mod-ru/releases/latest) (contains `Defilade_v1.0.2.CT` and `Defilade_RU_v1.0.2.CT`).
+2. Launch Defilade and start a Single-Player RTS Skirmish match (wait for the map to load).
+3. Open the `.CT` file in Cheat Engine 7.4+ and enable options (the table automatically locates Defilade's solo simulation process; `Alt+0` resets all options cleanly).
 
 ### HQ Console Mod Menu (Windows / Steam Deck)
 
-1. Extract `Defilade-ModMenu-v1.0.zip` to a separate folder.
-2. On Windows run `Defilade-ModMenu-Install.bat` and click Install. On Steam Deck / Linux run `bash install-steamdeck.sh --install`.
-3. Press `F1` (or `F2`) in battle. Use the installer's Uninstall button (or `bash install-steamdeck.sh --uninstall`) to restore vanilla files.
+1. Close the game. If v1.0.1 is installed, remove it with its original installer first. If paired with the Russian translation v1.3, remove v1.3 and install v1.5 before installing v1.0.2.
+2. Extract `Defilade-ModMenu-v1.0.2.zip` to a separate folder.
+3. On Windows run `Defilade-ModMenu-Install.bat` and click Install. On Steam Deck / Linux run `bash install-steamdeck.sh --install`.
+4. Press `F1` (or `F2`) in battle. Use the installer's Uninstall button (or `bash install-steamdeck.sh --uninstall`) to restore vanilla files.
 
 ---
 
 <a id="user-content-ru"></a>
 
-# Defilade - Мод-меню «Пульт штаба» v1.0 [EN / RU] и бесплатные таблицы .CT
+# Defilade - Мод-меню «Пульт штаба» v1.0.2 [EN / RU] и бесплатные таблицы .CT
 
 ![Обложка мод-меню Defilade](docs/screenshots/cover_wide.png)
 
-Внутриигровое мод-меню **«Пульт штаба»** для **Defilade** (`Early Access v0.1.241`, сборка Steam `27420905`) с интерфейсом `RU / EN`, плюс бесплатные таблицы Cheat Engine (`.CT` RU + EN) в День 0.
+Внутриигровое мод-меню **«Пульт штаба»** для **Defilade** (`Early Access v0.1.277`, сборка Steam `27690032`) с интерфейсом `RU / EN`, плюс бесплатные таблицы Cheat Engine (`.CT` RU + EN, v1.0.2) в День 0.
 
-Открывается в бою по **`F1`** (или **`F2`**) в виде тактической бронеконсоли со скошенным корпусом, выступающими верхними металлическими вкладками, фосфорным ЭЛТ-радаром, 16-сегментными LED-шкалами и авиационными тумблерами (не перекрывает края HUD, перетаскивается за шапку, масштаб `80% / 100% / 125%`). Не требует сторонних загрузчиков и полностью совместимо с моим [русификатором Defilade v1.0](https://github.com/neoru-droid/defilade-ru) - пакеты ставятся и удаляются в любом порядке.
+Открывается в бою по **`F1`** (или **`F2`**) в обновлённом интерфейсе в стиле Defilade: выбор подкреплений и точки высадки на карте, управление ресурсами, защитой, боезапасом, скоростью боя и камерой (масштаб `80% / 100% / 125%`). Не требует сторонних загрузчиков и полностью совместимо с моим [русификатором Defilade v1.5](https://github.com/neoru-droid/defilade-ru) - пакеты ставятся и удаляются в любом порядке.
 
 - **Страница игры, демо-видео и обновления:** https://neoru-droid.com/games/defilade/
 - **Ранний доступ на Boosty (14 дней, затем бесплатно здесь):** https://boosty.to/cd_tixo
@@ -80,12 +81,13 @@ Press **`F1`** (or **`F2`**) in battle to open the chamfered military command co
 
 ### Бесплатные таблицы Cheat Engine (.CT, доступны сразу)
 
-1. Скачай `Defilade_CT_RU_EN_v1.0.zip` из [GitHub Releases](https://github.com/neoru-droid/defilade-mod-ru/releases/latest) (внутри русская `Defilade_RU_v1.0.CT` и английская `Defilade_v1.0.CT`).
-2. Запусти Defilade и зайди в одиночный бой (Схватка или Оборона против ИИ).
-3. Открой таблицу в Cheat Engine 7.4+, подключи `Defilade.exe` и включай нужные строки по одной (`Alt+0` сбрасывает всё).
+1. Скачай `Defilade_CT_RU_EN_v1.0.2.zip` из [GitHub Releases](https://github.com/neoru-droid/defilade-mod-ru/releases/latest) (внутри русская `Defilade_RU_v1.0.2.CT` и английская `Defilade_v1.0.2.CT`).
+2. Запусти Defilade и зайди в одиночную схватку RTS против ИИ (дождись загрузки карты).
+3. Открой таблицу в Cheat Engine 7.4+ и включай нужные строки (таблица сама находит процесс симуляции одиночного боя; `Alt+0` сбрасывает всё).
 
 ### Мод-меню «Пульт штаба» (Windows / Steam Deck)
 
-1. Распакуй `Defilade-ModMenu-v1.0.zip` в отдельную папку.
-2. На Windows запусти `Defilade-ModMenu-Install.bat` и нажми «Установить». На Steam Deck / Linux выполни `bash install-steamdeck.sh --install`.
-3. В бою нажми `F1` (или `F2`). Для удаления нажми «Удалить» в установщике или выполни `bash install-steamdeck.sh --uninstall`.
+1. Закрой игру. Если установлен пульт 1.0.1, сначала удали его прежним установщиком. Если стоял перевод 1.3, удали его и установи перевод 1.5.
+2. Распакуй `Defilade-ModMenu-v1.0.2.zip` в отдельную папку.
+3. На Windows запусти `Defilade-ModMenu-Install.bat` и нажми «Установить». На Steam Deck / Linux выполни `bash install-steamdeck.sh --install`.
+4. В бою нажми `F1` (или `F2`). Для удаления нажми «Удалить» в установщике или выполни `bash install-steamdeck.sh --uninstall`.
