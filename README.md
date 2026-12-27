@@ -81,13 +81,13 @@ Press **`F1`** (or **`F2`**) in battle to open the Defilade-styled tactical cons
 
 ### Бесплатные таблицы Cheat Engine (.CT, доступны сразу)
 
-1. Скачай `Defilade_CT_RU_EN_v1.0.2.zip` из [GitHub Releases](https://github.com/neoru-droid/defilade-mod-ru/releases/latest) (внутри русская `Defilade_RU_v1.0.2.CT` и английская `Defilade_v1.0.2.CT`).
-2. Запусти Defilade и зайди в одиночную схватку RTS против ИИ (дождись загрузки карты).
-3. Открой таблицу в Cheat Engine 7.4+ и включай нужные строки (таблица сама находит процесс симуляции одиночного боя; `Alt+0` сбрасывает всё).
+1. Скачайте `Defilade_CT_RU_EN_v1.0.2.zip` из [GitHub Releases](https://github.com/neoru-droid/defilade-mod-ru/releases/latest) (внутри русская `Defilade_RU_v1.0.2.CT` и английская `Defilade_v1.0.2.CT`).
+2. Запустите Defilade и зайдите в одиночную схватку RTS против ИИ (дождитесь загрузки карты).
+3. Откройте таблицу в Cheat Engine 7.4+ и включайте нужные строки (таблица сама находит процесс симуляции одиночного боя; `Alt+0` сбрасывает всё).
 
 ### Мод-меню «Пульт штаба» (Windows / Steam Deck)
 
-1. Закрой игру. Если установлен пульт 1.0.1, сначала удали его прежним установщиком. Если стоял перевод 1.3, удали его и установи перевод 1.5.
-2. Распакуй `Defilade-ModMenu-v1.0.2.zip` в отдельную папку.
-3. На Windows запусти `Defilade-ModMenu-Install.bat` и нажми «Установить». На Steam Deck / Linux выполни `bash install-steamdeck.sh --install`.
-4. В бою нажми `F1` (или `F2`). Для удаления нажми «Удалить» в установщике или выполни `bash install-steamdeck.sh --uninstall`.
+1. Закройте игру. Если установлен пульт 1.0.1, сначала удалите его прежним установщиком. Если стоял перевод 1.3, удалите его и установите перевод 1.5.
+2. Распакуйте `Defilade-ModMenu-v1.0.2.zip` в отдельную папку.
+3. На Windows запустите `Defilade-ModMenu-Install.bat` и нажмите «Установить». На Steam Deck / Linux выполните `bash install-steamdeck.sh --install`.
+4. В бою нажмите `F1` (или `F2`). Для удаления нажмите «Удалить» в установщике или выполните `bash install-steamdeck.sh --uninstall`.
