@@ -4,9 +4,9 @@
 
 ![Defilade HQ Orders Mod Menu Cover](docs/screenshots/cover_wide_en.png)
 
-Bilingual (`EN / RU`) in-game mod menu **"HQ Console" (HQ orders)** for **Defilade** (`Early Access v0.1.277`, Steam build `27690032`), plus free Day-0 standalone **Cheat Engine `.CT` tables (`EN` + `RU`, v1.0.2)** for offline Single-Player / Skirmish AI.
+Bilingual (`EN / RU`) in-game mod menu **"HQ Console" (HQ orders)** for **Defilade** (`Early Access v0.1.280`, Steam build `27743284`), plus free Day-0 standalone **Cheat Engine `.CT` tables (`EN` + `RU`, v1.0.2)** for offline Single-Player / Skirmish AI.
 
-Press **`F1`** (or **`F2`**, or **`L3 + R3`** on gamepad) in battle to open the compact Defilade-styled tactical panel docked cleanly above the squad orders bar. During early tutorial hints it automatically moves upward to leave room for the instructor and captions. Works standalone on the English version or alongside my [Russian localization for Defilade v1.5](https://github.com/neoru-droid/defilade-ru) in any install/uninstall order without external loaders.
+Press **`F1`** (or **`F2`**, or **`L3 + R3`** on gamepad) in battle to open the compact Defilade-styled tactical panel docked cleanly above the squad orders bar. During early tutorial hints it automatically moves upward to leave room for the instructor and captions. Works standalone on the English version or alongside my [Russian localization for Defilade v1.5.1](https://github.com/neoru-droid/defilade-ru) in any install/uninstall order without external loaders.
 
 - **Game page, demo video & updates (EN):** https://neoru-droid.com/en/games/defilade/
 - **Страница игры, видео и обновления (RU):** https://neoru-droid.com/games/defilade/
@@ -48,7 +48,7 @@ Press **`F1`** (or **`F2`**, or **`L3 + R3`** on gamepad) in battle to open the 
 
 ### HQ Console Mod Menu (Windows / Steam Deck)
 
-1. Close the game. If v1.0.1 is installed, remove it with its original installer first. If paired with the Russian translation v1.3, remove v1.3 and install v1.5 before installing v1.0.2.
+1. Close the game. If v1.0.1 is installed, remove it with its original installer first. If paired with the Russian translation v1.3, remove v1.3 and install v1.5.1 before installing v1.0.2.
 2. Extract `Defilade-ModMenu-v1.0.2.zip` to a separate folder.
 3. On Windows run `Defilade-ModMenu-Install.bat` and click Install. On Steam Deck / Linux run `bash install-steamdeck.sh --install`.
 4. Press `F1` (or `F2`, or `L3 + R3`) in battle. Switch `EN / RU`, panel position, and scale inside the **HQ** tab. Use the installer's Uninstall button (or `bash install-steamdeck.sh --uninstall`) to restore vanilla files.
@@ -61,9 +61,9 @@ Press **`F1`** (or **`F2`**, or **`L3 + R3`** on gamepad) in battle to open the 
 
 ![Обложка мод-меню Defilade](docs/screenshots/cover_wide.png)
 
-Внутриигровое мод-меню **«Пульт штаба» (Приказы штаба)** для **Defilade** (`Early Access v0.1.277`, сборка Steam `27690032`) с интерфейсом `RU / EN`, плюс бесплатные таблицы Cheat Engine (`.CT` RU + EN, v1.0.2) в День 0.
+Внутриигровое мод-меню **«Пульт штаба» (Приказы штаба)** для **Defilade** (`Early Access v0.1.280`, сборка Steam `27743284`) с интерфейсом `RU / EN`, плюс бесплатные таблицы Cheat Engine (`.CT` RU + EN, v1.0.2) в День 0.
 
-Открывается в бою по **`F1`** (или **`F2`**, либо **`L3 + R3`** на геймпаде) в обновлённом интерфейсе в стиле Defilade над панелью приказов отряда. Во время первых подсказок обучения панель автоматически поднимается выше, освобождая место для инструктора и реплик. Не требует сторонних загрузчиков и полностью совместимо с моим [русификатором Defilade v1.5](https://github.com/neoru-droid/defilade-ru): пакеты ставятся и удаляются в любом порядке.
+Открывается в бою по **`F1`** (или **`F2`**, либо **`L3 + R3`** на геймпаде) в обновлённом интерфейсе в стиле Defilade над панелью приказов отряда. Во время первых подсказок обучения панель автоматически поднимается выше, освобождая место для инструктора и реплик. Не требует сторонних загрузчиков и полностью совместимо с моим [русификатором Defilade v1.5.1](https://github.com/neoru-droid/defilade-ru): пакеты ставятся и удаляются в любом порядке.
 
 - **Страница игры, демо-видео и обновления:** https://neoru-droid.com/games/defilade/
 - **Ранний доступ на Boosty (14 дней, затем бесплатно здесь):** https://boosty.to/cd_tixo
@@ -101,7 +101,7 @@ Press **`F1`** (or **`F2`**, or **`L3 + R3`** on gamepad) in battle to open the 
 
 ### Мод-меню «Пульт штаба» (Windows / Steam Deck)
 
-1. Закройте игру. Если установлен пульт 1.0.1, сначала удалите его прежним установщиком. Если стоял перевод 1.3, удалите его и установите перевод 1.5.
+1. Закройте игру. Если установлен пульт 1.0.1, сначала удалите его прежним установщиком. Если стоял перевод 1.3, удалите его и установите перевод 1.5.1.
 2. Распакуйте `Defilade-ModMenu-v1.0.2.zip` в отдельную папку.
 3. На Windows запустите `Defilade-ModMenu-Install.bat` и нажмите «Установить». На Steam Deck / Linux выполните `bash install-steamdeck.sh --install`.
 4. В бою нажмите `F1` (или `F2`, либо `L3 + R3`). Язык `RU / EN`, положение и размер панели меняются во вкладке **«Штаб»**. Для удаления нажмите «Удалить» в установщике или выполните `bash install-steamdeck.sh --uninstall`.
