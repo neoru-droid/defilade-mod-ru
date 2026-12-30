@@ -63,7 +63,7 @@ Press **`F1`** (or **`F2`**, or **`L3 + R3`** on gamepad) in battle to open the 
 1. Download `Defilade_CT_RU_EN_v1.0.3.zip` from [GitHub Releases](https://github.com/neoru-droid/defilade-mod-ru/releases/latest) (contains `Defilade_v1.0.3.CT` and `Defilade_RU_v1.0.3.CT`, 13 options for solo skirmish; standalone `Defilade_LuaUI_v1.0.3.CT` is also available for `v0.1.283` / Steam build `27764010`).
 2. Launch Defilade and start a Single-Player RTS Skirmish match (wait for the map to load).
 3. Open the `.CT` file in Cheat Engine 7.4+ and enable options (the table automatically locates Defilade's solo simulation process; `Alt+0` resets all options cleanly).
-4. **SHA-256 & VirusTotal (`v0.1.283` / `27764010`):**
+4. **Cheat Engine `.CT` SHA-256 & VirusTotal (`v0.1.283` / `27764010`):**
    - `Defilade_CT_RU_EN_v1.0.3.zip`: `9ef88d26803111cb1ea1bae4a1f236f351fe3f40394db6ecd29c3648fa940557` ([VT `0/64`](https://www.virustotal.com/gui/file/9ef88d26803111cb1ea1bae4a1f236f351fe3f40394db6ecd29c3648fa940557))
    - `Defilade_v1.0.3.CT`: `dae74738a0cbd3414db96ef3b63cf0ce16d0af1c408fd012312d5f8383d81025` ([VT `0/62`](https://www.virustotal.com/gui/file/dae74738a0cbd3414db96ef3b63cf0ce16d0af1c408fd012312d5f8383d81025))
    - `Defilade_RU_v1.0.3.CT`: `df2d63b1c9d74327733318b892d287df4af6632e5c01dd9f3a7857531928e0c9` ([VT `0/62`](https://www.virustotal.com/gui/file/df2d63b1c9d74327733318b892d287df4af6632e5c01dd9f3a7857531928e0c9))
@@ -130,7 +130,7 @@ Press **`F1`** (or **`F2`**, or **`L3 + R3`** on gamepad) in battle to open the 
 1. Скачайте `Defilade_CT_RU_EN_v1.0.3.zip` из [GitHub Releases](https://github.com/neoru-droid/defilade-mod-ru/releases/latest) (внутри русская `Defilade_RU_v1.0.3.CT` и английская `Defilade_v1.0.3.CT`, 13 опций для одиночной схватки; отдельная `Defilade_LuaUI_v1.0.3.CT` также обновлена под `v0.1.283` / `27764010`).
 2. Запустите Defilade и зайдите в одиночную схватку RTS против ИИ (дождитесь загрузки карты).
 3. Откройте таблицу в Cheat Engine 7.4+ и включайте нужные строки (таблица сама находит процесс симуляции одиночного боя; `Alt+0` сбрасывает всё).
-4. **SHA-256 и VirusTotal (`v0.1.283` / `27764010`):**
+4. **Таблицы `.CT` - SHA-256 и VirusTotal (`v0.1.283` / `27764010`):**
    - `Defilade_CT_RU_EN_v1.0.3.zip`: `9ef88d26803111cb1ea1bae4a1f236f351fe3f40394db6ecd29c3648fa940557` ([VT `0/64`](https://www.virustotal.com/gui/file/9ef88d26803111cb1ea1bae4a1f236f351fe3f40394db6ecd29c3648fa940557))
    - `Defilade_v1.0.3.CT`: `dae74738a0cbd3414db96ef3b63cf0ce16d0af1c408fd012312d5f8383d81025` ([VT `0/62`](https://www.virustotal.com/gui/file/dae74738a0cbd3414db96ef3b63cf0ce16d0af1c408fd012312d5f8383d81025))
    - `Defilade_RU_v1.0.3.CT`: `df2d63b1c9d74327733318b892d287df4af6632e5c01dd9f3a7857531928e0c9` ([VT `0/62`](https://www.virustotal.com/gui/file/df2d63b1c9d74327733318b892d287df4af6632e5c01dd9f3a7857531928e0c9))
