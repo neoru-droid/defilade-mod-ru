@@ -135,3 +135,8 @@ Press **`F1`** (or **`F2`**, or **`L3 + R3`** on gamepad) in battle to open the 
    - `Defilade_v1.0.3.CT`: `dae74738a0cbd3414db96ef3b63cf0ce16d0af1c408fd012312d5f8383d81025` ([VT `0/62`](https://www.virustotal.com/gui/file/dae74738a0cbd3414db96ef3b63cf0ce16d0af1c408fd012312d5f8383d81025))
    - `Defilade_RU_v1.0.3.CT`: `df2d63b1c9d74327733318b892d287df4af6632e5c01dd9f3a7857531928e0c9` ([VT `0/62`](https://www.virustotal.com/gui/file/df2d63b1c9d74327733318b892d287df4af6632e5c01dd9f3a7857531928e0c9))
    - `Defilade_LuaUI_v1.0.3.CT`: `d281bcd38d926338fecca2a93c5f89243644b28f524503e4d0924c64cbf0213c` ([VT `0/62`](https://www.virustotal.com/gui/file/d281bcd38d926338fecca2a93c5f89243644b28f524503e4d0924c64cbf0213c))
+
+## Скачать
+- **[Скачать мод-меню v1.0.4 (ZIP)](https://github.com/neoru-droid/defilade-mod-ru/releases/download/v1.0.4/Defilade-ModMenu-v1.0.3.zip)** · [Таблица .CT и другие файлы на GitHub Releases](https://github.com/neoru-droid/defilade-mod-ru/releases/latest)
+- **[Страница игры с видео-демо и установкой](https://neoru-droid.com/games/defilade/)** · **[Пост на Boosty](https://boosty.to/cd_tixo/posts/fa122875-1bca-4738-8b07-ba38e8b44252)**
+- **Обновления и поддержка:** обновления под патчи и другие моды выходят на витрине, поддержать разработку можно добровольно на [Boosty](https://boosty.to/cd_tixo)
